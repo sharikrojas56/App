@@ -1,3 +1,5 @@
+// USER
+
 package com.sena.app.Entity;
 
 import jakarta.persistence.Column;

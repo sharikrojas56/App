@@ -1,3 +1,5 @@
+// ROLE
+
 package com.sena.app.Entity;
 
 import java.time.LocalDateTime;
